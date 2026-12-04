@@ -1,0 +1,162 @@
+{
+ "zdroj": "tools/auta/auto_kod.py --typ suv (kodem v Blenderu), claude/plan_postavy.md cast 20",
+ "typ": "suv",
+ "rozmery_m": [
+  4.55,
+  1.87,
+  1.687
+ ],
+ "rozvor": 2.68,
+ "R_kola": 0.36,
+ "rozchod": 1.6,
+ "kola": {
+  "kolo_lp": [
+   1.38,
+   0.36,
+   -0.8
+  ],
+  "kolo_pp": [
+   1.38,
+   0.36,
+   0.8
+  ],
+  "kolo_lz": [
+   -1.3,
+   0.36,
+   -0.8
+  ],
+  "kolo_pz": [
+   -1.3,
+   0.36,
+   0.8
+  ]
+ },
+ "panty": {
+  "dvere_lp": {
+   "bod": [
+    0.8487,
+    0.0,
+    -0.905
+   ],
+   "osa": [
+    0,
+    1,
+    0
+   ],
+   "uhel": -1.1519
+  },
+  "dvere_pp": {
+   "bod": [
+    0.8487,
+    0.0,
+    0.905
+   ],
+   "osa": [
+    0,
+    1,
+    0
+   ],
+   "uhel": 1.1519
+  },
+  "dvere_lz": {
+   "bod": [
+    -0.27,
+    0.0,
+    -0.905
+   ],
+   "osa": [
+    0,
+    1,
+    0
+   ],
+   "uhel": -1.1519
+  },
+  "dvere_pz": {
+   "bod": [
+    -0.27,
+    0.0,
+    0.905
+   ],
+   "osa": [
+    0,
+    1,
+    0
+   ],
+   "uhel": 1.1519
+  },
+  "vyko": {
+   "bod": [
+    -2.0884,
+    1.62,
+    -0.0
+   ],
+   "osa": [
+    0,
+    0,
+    -1
+   ],
+   "uhel": 1.4835
+  }
+ },
+ "materialy": {
+  "lak": "barva instance (lak auta)",
+  "svetla_p": "svit v noci",
+  "svetla_z": "svit v noci a pri brzdeni",
+  "sklo": "pruhledne",
+  "vnitrek": "tmavy, rub karoserie a dveri v hre stejne"
+ },
+ "trojuhelniky": {
+  "karoserie": 353,
+  "dvere_lp": 44,
+  "dvere_lz": 44,
+  "sklo_lp": 6,
+  "sklo": 12,
+  "sklo_lz": 2,
+  "sklo_vyko": 4,
+  "dvere_pp": 44,
+  "dvere_pz": 44,
+  "sklo_pp": 6,
+  "vyko": 24,
+  "sklo_pz": 2,
+  "svetla_p": 16,
+  "svetla_z": 12,
+  "kolo_lp": 60,
+  "kolo_pp": 60,
+  "kolo_lz": 60,
+  "kolo_pz": 60,
+  "vnitrek": 36
+ },
+ "celkem": 889,
+ "souradnice": "glTF / hra: x vpred, y nahoru, z vpravo; zem y = 0",
+ "nastup": {
+  "ridic": {
+   "sed": [
+    -0.1261,
+    0.7829,
+    -0.37
+   ],
+   "dvere": "dvere_lp"
+  },
+  "spolujezdec": {
+   "sed": [
+    -0.1261,
+    0.7829,
+    0.37
+   ],
+   "dvere": "dvere_pp"
+  },
+  "volant": [
+   0.4124,
+   1.0652,
+   -0.37
+  ]
+ },
+ "kufr": {
+  "x0": -1.045,
+  "x1": -2.095,
+  "zad": -2.275,
+  "y0": 0.74,
+  "y1": 1.12,
+  "w": 0.715
+ }
+}
