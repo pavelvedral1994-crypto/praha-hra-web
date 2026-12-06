@@ -1,0 +1,40 @@
+{
+ "zdroj": "tools/auta/auto_kod.py --typ sanitka (kodem v Blenderu), claude/plan_postavy.md cast 20",
+ "typ": "sanitka",
+ "rozmery_m": [
+  5.5,
+  2.0,
+  2.75
+ ],
+ "rozvor": 3.6,
+ "R_kola": 0.36,
+ "rozchod": 1.74,
+ "kola": {},
+ "panty": {
+  "vyko": {
+   "bod": [
+    -2.69,
+    2.6589,
+    -0.0
+   ],
+   "osa": [
+    0,
+    0,
+    -1
+   ],
+   "uhel": 1.4835
+  }
+ },
+ "materialy": {
+  "lak": "barva instance (lak auta)",
+  "svetla_p": "svit v noci",
+  "svetla_z": "svit v noci a pri brzdeni",
+  "sklo": "pruhledne",
+  "vnitrek": "tmavy, rub karoserie a dveri v hre stejne"
+ },
+ "trojuhelniky": {
+  "karoserie": 128
+ },
+ "celkem": 128,
+ "souradnice": "glTF / hra: x vpred, y nahoru, z vpravo; zem y = 0"
+}

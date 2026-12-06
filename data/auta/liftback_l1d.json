@@ -1,0 +1,162 @@
+{
+ "zdroj": "tools/auta/auto_kod.py --typ liftback (kodem v Blenderu), claude/plan_postavy.md cast 20",
+ "typ": "liftback",
+ "rozmery_m": [
+  4.7,
+  1.83,
+  1.515
+ ],
+ "rozvor": 2.685,
+ "R_kola": 0.32,
+ "rozchod": 1.55,
+ "kola": {
+  "kolo_lp": [
+   1.43,
+   0.32,
+   -0.775
+  ],
+  "kolo_pp": [
+   1.43,
+   0.32,
+   0.775
+  ],
+  "kolo_lz": [
+   -1.255,
+   0.32,
+   -0.775
+  ],
+  "kolo_pz": [
+   -1.255,
+   0.32,
+   0.775
+  ]
+ },
+ "panty": {
+  "dvere_lp": {
+   "bod": [
+    0.8498,
+    0.0,
+    -0.885
+   ],
+   "osa": [
+    0,
+    1,
+    0
+   ],
+   "uhel": -1.1519
+  },
+  "dvere_pp": {
+   "bod": [
+    0.8498,
+    0.0,
+    0.885
+   ],
+   "osa": [
+    0,
+    1,
+    0
+   ],
+   "uhel": 1.1519
+  },
+  "dvere_lz": {
+   "bod": [
+    -0.27,
+    0.0,
+    -0.885
+   ],
+   "osa": [
+    0,
+    1,
+    0
+   ],
+   "uhel": -1.1519
+  },
+  "dvere_pz": {
+   "bod": [
+    -0.27,
+    0.0,
+    0.885
+   ],
+   "osa": [
+    0,
+    1,
+    0
+   ],
+   "uhel": 1.1519
+  },
+  "vyko": {
+   "bod": [
+    -0.99,
+    1.45,
+    -0.0
+   ],
+   "osa": [
+    0,
+    0,
+    -1
+   ],
+   "uhel": 1.4835
+  }
+ },
+ "materialy": {
+  "lak": "barva instance (lak auta)",
+  "svetla_p": "svit v noci",
+  "svetla_z": "svit v noci a pri brzdeni",
+  "sklo": "pruhledne",
+  "vnitrek": "tmavy, rub karoserie a dveri v hre stejne"
+ },
+ "trojuhelniky": {
+  "karoserie": 299,
+  "dvere_lp": 44,
+  "sklo_lp": 6,
+  "dvere_lz": 44,
+  "sklo": 12,
+  "vyko": 68,
+  "sklo_lz": 2,
+  "sklo_vyko": 16,
+  "dvere_pp": 44,
+  "sklo_pp": 6,
+  "dvere_pz": 44,
+  "sklo_pz": 2,
+  "svetla_p": 16,
+  "svetla_z": 12,
+  "kolo_lp": 60,
+  "kolo_pp": 60,
+  "kolo_lz": 60,
+  "kolo_pz": 60,
+  "vnitrek": 36
+ },
+ "celkem": 891,
+ "souradnice": "glTF / hra: x vpred, y nahoru, z vpravo; zem y = 0",
+ "nastup": {
+  "ridic": {
+   "sed": [
+    -0.1221,
+    0.655,
+    -0.37
+   ],
+   "dvere": "dvere_lp"
+  },
+  "spolujezdec": {
+   "sed": [
+    -0.1221,
+    0.655,
+    0.37
+   ],
+   "dvere": "dvere_pp"
+  },
+  "volant": [
+   0.4179,
+   0.94,
+   -0.37
+  ]
+ },
+ "kufr": {
+  "x0": -1.17,
+  "x1": -2.17,
+  "zad": -2.35,
+  "y0": 0.6,
+  "y1": 0.98,
+  "w": 0.695
+ }
+}
