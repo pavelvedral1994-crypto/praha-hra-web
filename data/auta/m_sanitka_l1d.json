@@ -1,0 +1,158 @@
+{
+ "zdroj": "tools/auta/auto_meshy3.py --typ m_dodavka (Meshy Smart Topology T2.5, ~1 500 tr. + textura Meshy, vymysleny vuz bez znacek; vnitrek, nastup a kufr z dodavka; Pavel 9. 12. 2026, claude/meshy_75.md); polep sanitka skriptem tools/auta/auto_polep.py (chat B 9. 12. 2026)",
+ "typ": "m_sanitka",
+ "rozmery_m": [
+  5.5,
+  2.05,
+  2.55
+ ],
+ "rozvor": 3.391,
+ "R_kola": 0.349,
+ "rozchod": 1.463,
+ "kola": {
+  "kolo_lp": [
+   1.798,
+   0.349,
+   -0.732
+  ],
+  "kolo_pp": [
+   1.798,
+   0.349,
+   0.731
+  ],
+  "kolo_lz": [
+   -1.593,
+   0.349,
+   -0.733
+  ],
+  "kolo_pz": [
+   -1.593,
+   0.349,
+   0.731
+  ]
+ },
+ "panty": {
+  "dvere_lp": {
+   "bod": [
+    1.678,
+    0.0,
+    -1.006
+   ],
+   "osa": [
+    0,
+    1,
+    0
+   ],
+   "uhel": -1.1519
+  },
+  "dvere_pp": {
+   "bod": [
+    1.678,
+    0.0,
+    1.006
+   ],
+   "osa": [
+    0,
+    1,
+    0
+   ],
+   "uhel": 1.1519
+  },
+  "vyko": {
+   "bod": [
+    -2.5,
+    2.383,
+    -0.0
+   ],
+   "osa": [
+    0,
+    0,
+    -1
+   ],
+   "uhel": 1.4835
+  }
+ },
+ "materialy": {
+  "tex": "textura Meshy, lak podle masky v alfe (barva instance)",
+  "tex_svp": "svit v noci",
+  "tex_svz": "svit v noci a pri brzdeni",
+  "vnitrek": "tmavy"
+ },
+ "trojuhelniky": {
+  "L1": 1675,
+  "L2": 520,
+  "L3": 216,
+  "L1D": 1840
+ },
+ "celkem": 1840,
+ "souradnice": "glTF / hra: x vpred, y nahoru, z vpravo; zem y = 0",
+ "nastup": {
+  "ridic": {
+   "sed": [
+    0.831,
+    0.8876,
+    -0.3792
+   ],
+   "dvere": "dvere_lp"
+  },
+  "spolujezdec": {
+   "sed": [
+    0.831,
+    0.8876,
+    0.3792
+   ],
+   "dvere": "dvere_pp"
+  },
+  "volant": [
+   1.2976,
+   1.1757,
+   -0.3792
+  ]
+ },
+ "kufr": {
+  "x0": -0.07,
+  "x1": -2.57,
+  "zad": -2.75,
+  "y0": 0.632,
+  "y1": 2.025,
+  "w": 0.799
+ },
+ "textura": "m_sanitka_tex.webp",
+ "dvere": "dod",
+ "zaklad": "m_dodavka",
+ "polep": "sanitka",
+ "majaky": [
+  [
+   0.08,
+   0.32,
+   2.58,
+   2.63,
+   -0.62,
+   -0.22
+  ],
+  [
+   0.08,
+   0.32,
+   2.58,
+   2.63,
+   0.22,
+   0.62
+  ],
+  [
+   -2.4,
+   -2.26,
+   2.547,
+   2.647,
+   -0.875,
+   -0.735
+  ],
+  [
+   -2.4,
+   -2.26,
+   2.547,
+   2.647,
+   0.735,
+   0.875
+  ]
+ ]
+}

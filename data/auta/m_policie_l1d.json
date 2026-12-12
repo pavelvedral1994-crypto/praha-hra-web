@@ -1,0 +1,167 @@
+{
+ "zdroj": "tools/auta/auto_meshy3.py (Meshy Smart Topology T2.5 z bocniho pohledu, 1 265 tr. + textura Meshy, vymysleny vuz bez znacek; Pavel 9. 12. 2026, claude/meshy_75.md); polep policie skriptem tools/auta/auto_polep.py (chat B 9. 12. 2026)",
+ "typ": "m_policie",
+ "rozmery_m": [
+  4.6,
+  1.912,
+  1.602
+ ],
+ "rozvor": 2.732,
+ "R_kola": 0.296,
+ "rozchod": 1.582,
+ "kola": {
+  "kolo_lp": [
+   1.398,
+   0.296,
+   -0.792
+  ],
+  "kolo_pp": [
+   1.398,
+   0.296,
+   0.791
+  ],
+  "kolo_lz": [
+   -1.334,
+   0.296,
+   -0.792
+  ],
+  "kolo_pz": [
+   -1.334,
+   0.296,
+   0.791
+  ]
+ },
+ "panty": {
+  "dvere_lp": {
+   "bod": [
+    0.852,
+    0.0,
+    -0.972
+   ],
+   "osa": [
+    0,
+    1,
+    0
+   ],
+   "uhel": -1.1519
+  },
+  "dvere_pp": {
+   "bod": [
+    0.852,
+    0.0,
+    0.954
+   ],
+   "osa": [
+    0,
+    1,
+    0
+   ],
+   "uhel": 1.1519
+  },
+  "dvere_lz": {
+   "bod": [
+    -0.241,
+    0.0,
+    -0.923
+   ],
+   "osa": [
+    0,
+    1,
+    0
+   ],
+   "uhel": -1.1519
+  },
+  "dvere_pz": {
+   "bod": [
+    -0.238,
+    0.0,
+    0.921
+   ],
+   "osa": [
+    0,
+    1,
+    0
+   ],
+   "uhel": 1.1519
+  },
+  "vyko": {
+   "bod": [
+    -1.772,
+    1.478,
+    -0.0
+   ],
+   "osa": [
+    0,
+    0,
+    -1
+   ],
+   "uhel": 1.4835
+  }
+ },
+ "materialy": {
+  "tex": "textura Meshy, lak podle masky v alfe (barva instance)",
+  "tex_svp": "svit v noci",
+  "tex_svz": "svit v noci a pri brzdeni",
+  "vnitrek": "tmavy"
+ },
+ "trojuhelniky": {
+  "L1": 1634,
+  "L2": 596,
+  "L3": 316,
+  "L1D": 2061
+ },
+ "celkem": 2061,
+ "souradnice": "glTF / hra: x vpred, y nahoru, z vpravo; zem y = 0",
+ "nastup": {
+  "ridic": {
+   "sed": [
+    -0.15,
+    0.655,
+    -0.37
+   ],
+   "dvere": "dvere_lp"
+  },
+  "spolujezdec": {
+   "sed": [
+    -0.15,
+    0.655,
+    0.37
+   ],
+   "dvere": "dvere_pp"
+  },
+  "volant": [
+   0.36,
+   0.94,
+   -0.37
+  ]
+ },
+ "kufr": {
+  "x0": -1.07,
+  "x1": -2.12,
+  "zad": -2.3,
+  "y0": 0.62,
+  "y1": 1.02,
+  "w": 0.675
+ },
+ "textura": "m_policie_tex.webp",
+ "zaklad": "kombim",
+ "polep": "policie",
+ "majaky": [
+  [
+   -0.97,
+   -0.75,
+   1.613,
+   1.658,
+   -0.57,
+   -0.13
+  ],
+  [
+   -0.97,
+   -0.75,
+   1.613,
+   1.658,
+   0.13,
+   0.57
+  ]
+ ]
+}
