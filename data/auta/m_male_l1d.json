@@ -1,0 +1,125 @@
+{
+ "zdroj": "tools/auta/auto_meshy3.py --typ m_male (Meshy Smart Topology T2.5, ~1 500 tr. + textura Meshy, vymysleny vuz bez znacek; vnitrek, nastup a kufr z male; Pavel 9. 12. 2026, claude/meshy_75.md)",
+ "typ": "m_male",
+ "rozmery_m": [
+  4.0,
+  1.72,
+  1.46
+ ],
+ "rozvor": 2.487,
+ "R_kola": 0.319,
+ "rozchod": 1.421,
+ "kola": {
+  "kolo_lp": [
+   1.196,
+   0.319,
+   -0.705
+  ],
+  "kolo_pp": [
+   1.196,
+   0.319,
+   0.716
+  ],
+  "kolo_lz": [
+   -1.291,
+   0.319,
+   -0.702
+  ],
+  "kolo_pz": [
+   -1.291,
+   0.319,
+   0.71
+  ]
+ },
+ "panty": {
+  "dvere_lp": {
+   "bod": [
+    0.699,
+    0.0,
+    -0.903
+   ],
+   "osa": [
+    0,
+    1,
+    0
+   ],
+   "uhel": -1.1519
+  },
+  "dvere_pp": {
+   "bod": [
+    0.699,
+    0.0,
+    0.876
+   ],
+   "osa": [
+    0,
+    1,
+    0
+   ],
+   "uhel": 1.1519
+  },
+  "vyko": {
+   "bod": [
+    -1.45,
+    1.365,
+    -0.0
+   ],
+   "osa": [
+    0,
+    0,
+    -1
+   ],
+   "uhel": 1.4835
+  }
+ },
+ "materialy": {
+  "tex": "textura Meshy, lak podle masky v alfe (barva instance)",
+  "tex_svp": "svit v noci",
+  "tex_svz": "svit v noci a pri brzdeni",
+  "vnitrek": "tmavy"
+ },
+ "trojuhelniky": {
+  "L1": 1435,
+  "L1_karoserie": 1007,
+  "L2": 460,
+  "L2_karoserie": 340,
+  "L3": 192,
+  "L3_karoserie": 120,
+  "L1d": 1970
+ },
+ "celkem": 1970,
+ "souradnice": "glTF / hra: x vpred, y nahoru, z vpravo; zem y = 0",
+ "nastup": {
+  "ridic": {
+   "sed": [
+    -0.1883,
+    0.5167,
+    -0.37
+   ],
+   "dvere": "dvere_lp"
+  },
+  "spolujezdec": {
+   "sed": [
+    -0.1883,
+    0.5167,
+    0.37
+   ],
+   "dvere": "dvere_pp"
+  },
+  "volant": [
+   0.305,
+   0.786,
+   -0.37
+  ]
+ },
+ "kufr": {
+  "x0": -0.983,
+  "x1": -1.82,
+  "zad": -2.0,
+  "y0": 0.624,
+  "y1": 0.926,
+  "w": 0.64
+ },
+ "textura": "m_male_tex.webp",
+ "dvere": 2
+}

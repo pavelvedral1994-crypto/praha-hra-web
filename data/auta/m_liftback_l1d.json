@@ -1,0 +1,151 @@
+{
+ "zdroj": "tools/auta/auto_meshy3.py --typ m_liftback (Meshy Smart Topology T2.5, ~1 500 tr. + textura Meshy, vymysleny vuz bez znacek; vnitrek, nastup a kufr z liftback; Pavel 9. 12. 2026, claude/meshy_75.md)",
+ "typ": "m_liftback",
+ "rozmery_m": [
+  4.7,
+  1.83,
+  1.48
+ ],
+ "rozvor": 2.737,
+ "R_kola": 0.312,
+ "rozchod": 1.506,
+ "kola": {
+  "kolo_lp": [
+   1.438,
+   0.312,
+   -0.748
+  ],
+  "kolo_pp": [
+   1.438,
+   0.312,
+   0.758
+  ],
+  "kolo_lz": [
+   -1.299,
+   0.312,
+   -0.748
+  ],
+  "kolo_pz": [
+   -1.299,
+   0.312,
+   0.757
+  ]
+ },
+ "panty": {
+  "dvere_lp": {
+   "bod": [
+    0.891,
+    0.0,
+    -0.96
+   ],
+   "osa": [
+    0,
+    1,
+    0
+   ],
+   "uhel": -1.1519
+  },
+  "dvere_pp": {
+   "bod": [
+    0.891,
+    0.0,
+    0.955
+   ],
+   "osa": [
+    0,
+    1,
+    0
+   ],
+   "uhel": 1.1519
+  },
+  "dvere_lz": {
+   "bod": [
+    -0.204,
+    0.0,
+    -0.882
+   ],
+   "osa": [
+    0,
+    1,
+    0
+   ],
+   "uhel": -1.1519
+  },
+  "dvere_pz": {
+   "bod": [
+    -0.204,
+    0.0,
+    0.879
+   ],
+   "osa": [
+    0,
+    1,
+    0
+   ],
+   "uhel": 1.1519
+  },
+  "vyko": {
+   "bod": [
+    -1.1,
+    1.391,
+    -0.0
+   ],
+   "osa": [
+    0,
+    0,
+    -1
+   ],
+   "uhel": 1.4835
+  }
+ },
+ "materialy": {
+  "tex": "textura Meshy, lak podle masky v alfe (barva instance)",
+  "tex_svp": "svit v noci",
+  "tex_svz": "svit v noci a pri brzdeni",
+  "vnitrek": "tmavy"
+ },
+ "trojuhelniky": {
+  "L1": 1671,
+  "L1_karoserie": 1243,
+  "L2": 459,
+  "L2_karoserie": 339,
+  "L3": 192,
+  "L3_karoserie": 120,
+  "L1d": 2551
+ },
+ "celkem": 2551,
+ "souradnice": "glTF / hra: x vpred, y nahoru, z vpravo; zem y = 0",
+ "nastup": {
+  "ridic": {
+   "sed": [
+    -0.0985,
+    0.542,
+    -0.37
+   ],
+   "dvere": "dvere_lp"
+  },
+  "spolujezdec": {
+   "sed": [
+    -0.0985,
+    0.542,
+    0.37
+   ],
+   "dvere": "dvere_pp"
+  },
+  "volant": [
+   0.4512,
+   0.8204,
+   -0.37
+  ]
+ },
+ "kufr": {
+  "x0": -1.17,
+  "x1": -2.17,
+  "zad": -2.35,
+  "y0": 0.586,
+  "y1": 0.957,
+  "w": 0.695
+ },
+ "textura": "m_liftback_tex.webp",
+ "dvere": 4
+}

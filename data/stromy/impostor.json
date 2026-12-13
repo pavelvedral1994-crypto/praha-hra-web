@@ -1,0 +1,70 @@
+{
+ "v": 1,
+ "w": 1024,
+ "h": 1024,
+ "cell": 128,
+ "cols": 8,
+ "rows": 8,
+ "druhy": [
+  "lipa",
+  "javor",
+  "jirovec",
+  "dub a platan",
+  "briza",
+  "topol",
+  "jehlicnan"
+ ],
+ "box": [
+  12.0,
+  12.0
+ ],
+ "elev": 10.0,
+ "ktx2": "impostor.ktx2",
+ "png": "impostor.png",
+ "koruna": [
+  [
+   0.499,
+   0.494,
+   0.271,
+   0.257
+  ],
+  [
+   0.5,
+   0.413,
+   0.245,
+   0.321
+  ],
+  [
+   0.499,
+   0.448,
+   0.252,
+   0.278
+  ],
+  [
+   0.498,
+   0.471,
+   0.281,
+   0.288
+  ],
+  [
+   0.5,
+   0.503,
+   0.205,
+   0.343
+  ],
+  [
+   0.5,
+   0.499,
+   0.133,
+   0.35
+  ],
+  [
+   0.499,
+   0.334,
+   0.133,
+   0.302
+  ]
+ ],
+ "zdroj": "Blender 5.3 + Sapling Tree Gen (presety apple, small_maple, black_oak, cambridge_oak, white_birch, lombardy_poplar, balsam_fir), tvar listu Meshy (Nano Banana 2)",
+ "pozn": "radek 0 = horni okraj obrazku (KTX2 i PNG, prvni radek dat); R svetlost listi (prumer 0,5), G nahoda listu, B drevo, A listi; linearni data"
+}
